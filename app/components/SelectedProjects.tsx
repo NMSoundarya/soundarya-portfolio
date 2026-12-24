@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import GitHubProjects from "./GitHubProjects";
 
 type Project = { title: string; description: string; tags: string[]; href: string };
 
@@ -29,6 +30,11 @@ export default function SelectedProjects() {
             </motion.div>
           </Link>
         ))}
+      </div>
+
+      <div className="mx-auto mt-16 max-w-5xl">
+        <h2 className="mb-10 text-center text-3xl font-bold">On GitHub</h2>
+        <GitHubProjects />
       </div>
     </section>
   );
