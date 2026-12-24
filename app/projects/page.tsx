@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { SiC, SiCplusplus, SiPython, SiDocker, SiJenkins, SiGithubactions, SiReact, SiFastapi } from "react-icons/si";
 import FloatingTechIcons from "../components/FloatingTechIcons";
 import AnimatedCheck from "../components/AnimatedCheck";
+import GitHubProjects from "../components/GitHubProjects";
 
 type Project = {
   slug: string;
@@ -50,6 +51,9 @@ export default function ProjectsPage() {
             </Link>
           ))}
         </div>
+
+        <h2 className="mb-6 mt-16 text-2xl font-bold">On GitHub</h2>
+        <GitHubProjects />
       </div>
     </main>
   );

@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import CircuitCanvas from "./CircuitCanvas";
+import SocialLinks from "./SocialLinks";
 export default function Home_Landingpage() {
   return (
     <section className="relative flex min-h-[90vh] flex-col items-center justify-center gap-6 overflow-hidden bg-slate-950 px-8 text-center text-white">
@@ -84,6 +85,7 @@ export default function Home_Landingpage() {
             Download Resume
           </a>
         </motion.div>
+        <SocialLinks />
       </div>
     </section>
   );
