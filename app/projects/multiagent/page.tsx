@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import ProjectSummary from "../../components/ProjectSummary";
 import { SiFastapi, SiReact, SiPostgresql, SiDocker } from "react-icons/si";
 import FloatingTechIcons from "../../components/FloatingTechIcons";
 import AnimatedCheck from "../../components/AnimatedCheck";
@@ -20,33 +21,12 @@ export default function MultiagentPage() {
       </div>
 
       <div className="mx-auto max-w-3xl px-8 py-16">
-        <section>
-          <h2 className="text-xl font-semibold">Problem</h2>
-          <p className="mt-2 text-gray-600">Building workflows that combine multiple AI agents typically requires custom orchestration code for every new combination of agents.</p>
-        </section>
-
-        <section className="mt-8">
-          <h2 className="text-xl font-semibold">Objective</h2>
-          <p className="mt-2 text-gray-600">Build a platform for creating AI agents and wiring several agents into one workflow by drawing a diagram rather than writing code.</p>
-        </section>
-
-        <section className="mt-8">
-          <h2 className="text-xl font-semibold">Solution</h2>
-          <ul className="mt-2 flex flex-col gap-2 text-sm text-gray-600">
-            <li className="flex gap-2"><span className="text-blue-500">▸</span><span>FastAPI + React application backed by PostgreSQL and Qdrant, with six Docker services.</span></li>
-            <li className="flex gap-2"><span className="text-blue-500">▸</span><span>Agents answer from user documents and run on OpenAI, Anthropic, Google, or a local model — without an API key or data leaving the machine.</span></li>
-            <li className="flex gap-2"><span className="text-blue-500">▸</span><span>Workflows are reachable through a browser, REST call, webhook, or Slack mention.</span></li>
-          </ul>
-        </section>
-
-        <section className="mt-8">
-          <h2 className="text-xl font-semibold">Technologies</h2>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {["FastAPI", "React", "PostgreSQL", "Qdrant", "Docker", "REST", "Webhooks", "Slack"].map((tech) => (
-              <span key={tech} className="rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">{tech}</span>
-            ))}
-          </div>
-        </section>
+        <ProjectSummary
+          problem="Combining several AI agents typically needs custom orchestration code for each new combination."
+          built="A FastAPI + React platform, backed by PostgreSQL and Qdrant in six Docker services, where workflows are drawn as diagrams. Agents answer from user documents using hosted or local models, reachable by browser, REST, webhook or Slack."
+          result="418 backend tests and 95 frontend tests."
+          tools={["FastAPI", "React", "PostgreSQL", "Qdrant", "Docker"]}
+        />
 
         <section className="mt-8">
           <h2 className="flex items-center gap-2 text-xl font-semibold">Results <AnimatedCheck /></h2>

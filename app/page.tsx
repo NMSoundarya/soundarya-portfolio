@@ -10,6 +10,7 @@ import Resume from "./components/Resume";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import FadeIn from "./components/FadeIn";
+import ResultsStrip from "./components/ResultsStrip";
 import BackToTop from "./components/BackToTop";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
     <main>
       <Navbar />
       <Home_Landingpage />
+      <FadeIn><ResultsStrip /></FadeIn>
       <TechMarquee />
       <FadeIn><About /></FadeIn>
       <FadeIn><TechnicalFocus /></FadeIn>
